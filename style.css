@@ -1,1 +1,65 @@
 
+/* Remove all normal webpage spacing and backgrounds */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+}
+
+/* Centre the icon inside the small iframe */
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Clickable icon button */
+
+#informationButton {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 5px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    cursor: pointer;
+}
+
+/* Icon image */
+
+#informationButton img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    user-select: none;
+    pointer-events: none;
+
+    transition:
+        transform 150ms ease,
+        filter 150ms ease;
+}
+
+/* Small hover response */
+
+#informationButton:hover img {
+    transform: scale(1.06);
+    filter: brightness(1.12);
+}
+
+/* Click response */
+
+#informationButton:active img {
+    transform: scale(0.94);
+}
